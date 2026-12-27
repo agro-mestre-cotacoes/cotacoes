@@ -1,0 +1,13 @@
+{
+  "atualizadoEm": "27/12/2026",
+  "fonte": "Preencha com a fonte que você tem direito de usar",
+  "aviso": "Preços de referência. Confirme com a cooperativa ou o comprador.",
+  "itens": [
+    { "produto": "Soja", "unidade": "saca 60 kg", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 },
+    { "produto": "Milho", "unidade": "saca 60 kg", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 },
+    { "produto": "Trigo", "unidade": "saca 60 kg", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 },
+    { "produto": "Feijão", "unidade": "saca 60 kg", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 },
+    { "produto": "Café arábica", "unidade": "saca 60 kg", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 },
+    { "produto": "Boi gordo", "unidade": "arroba", "praca": "Sua região", "preco": 0.00, "variacao": 0.0 }
+  ]
+}
